@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.DS_Store
+*.log
+listenmindfully.html
+listenmindfully_files/
+roomnexa.html
+roomnexa_files/

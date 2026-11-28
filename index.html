@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" class="hello hello-a1">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Mohit · Video Editor, Instagram &amp; YouTube Manager</title>
+  <meta name="description" content="Mohit — Video Editor, Instagram Profile Handler, and YouTube Channel Manager. Crafting retention-driven reels, visual systems, and scalable content engines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body data-view="abcd">
+  <!-- Hello Hero (initial screen, flies into header on scroll or click) -->
+  <div class="hello-hero" id="hello" aria-hidden="true">
+    <p class="h-a"><span>Mohit Studio</span></p>
+    <p class="h-b">Video, Reels &amp; Channel Growth.</p>
+  </div>
+
+  <!-- Fixed 12-col Exclusion Header -->
+  <header class="site-head" id="siteHead">
+    <span class="at-1"><a class="h-t" href="#list" id="brandHome" aria-label="Mohit Studio, to the project list">Mohit Studio</a></span>
+    <span class="meta-num at-3 hd-x" id="clock" title="Local time (IST)">00:00:00</span>
+    <span class="meta-num at-4 hd-x" id="counter" title="Portfolio views">00000000001</span>
+    <nav class="menu at-7" aria-label="Projects">
+      <span class="menu-k">Projects:</span>
+      <button type="button" class="nav-link" data-view="abcd" aria-pressed="true">List</button>
+      <button type="button" class="nav-link" data-view="grid" aria-pressed="false">Grid</button>
+      <button type="button" class="nav-link" data-view="sphere" aria-pressed="false">3D</button>
+    </nav>
+    <nav class="menu at-10" aria-label="Studio">
+      <button type="button" class="nav-link" data-view="about" aria-pressed="false">About</button>
+      <button type="button" class="nav-link" id="navLab" data-view="lab" aria-pressed="false">Lab</button>
+    </nav>
+    <span class="at-11 hd-x"><span class="est-sq">■</span>Est. <span class="year">2023</span></span>
+    <svg class="mark at-12" viewBox="0 0 148.31 106.14" role="img" aria-label="Mohit Studio mark">
+      <path d="m132.55,4.59c13.21,15.75,11.16,39.22-4.59,52.43-15.75,13.21-39.22,11.16-52.43-4.59L132.55,4.59Z"/>
+      <path d="m59.74,41.81c13.21,15.75,11.16,39.22-4.59,52.43-15.75,13.21-39.22,11.16-52.43-4.59l57.02-47.85Z"/>
+      <path d="m24.34,71.5C6.91,60.61,1.61,37.65,12.5,20.21,23.4,2.78,46.36-2.52,63.79,8.37l-39.450,63.12Z"/>
+      <path d="m145.59,65.72c0,20.55-16.66,37.22-37.22,37.22s-37.22-16.66-37.22-37.22h74.44Z"/>
+    </svg>
+  </header>
+
+  <!-- Stage for Grid & 3D Views -->
+  <main class="stage" id="stage" aria-label="Story archive">
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <div class="world" id="world"></div>
+    <div class="infos" id="infos" aria-hidden="true"></div>
+    <div class="lens" aria-hidden="true"></div>
+    <canvas id="logo3d" aria-label="Interactive 3D story sphere"></canvas>
+  </main>
+
+  <!-- List / ABCD Index View -->
+  <section class="matrix on" id="matrix" aria-label="Project index">
+    <div class="mx-title" id="mxTitle" role="heading" aria-level="1">
+      <span class="mx-tx mx-a">Video &amp; Social Studio.</span>
+      <span class="mx-tx mx-b">Editing high-retention reels, handling Instagram profiles, and growing YouTube channels that last.</span>
+    </div>
+
+    <div class="halves" id="halves"></div>
+
+    <button type="button" class="list-sw" id="themeToggle" aria-label="Toggle light and dark theme">Theme: Light</button>
+
+    <footer class="foot" id="footer">
+      <div class="foot-head">
+        <div class="foot-top">
+          <a class="foot-ig" href="https://www.instagram.com/listenmindfully/" target="_blank" rel="noopener">@listenmindfully</a>
+          <a class="foot-li" href="https://www.instagram.com/roomnexa__official/" target="_blank" rel="noopener">@roomnexa__official</a>
+          <span class="foot-tag">Video Editor &amp; Channel Manager.</span>
+        </div>
+        <div class="foot-logo-wrap" aria-label="Mohit Studio">
+          <svg class="foot-logo" viewBox="0 0 1440 220" role="img" aria-label="Mohit Studio">
+            <text x="0" y="185" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="195" letter-spacing="-0.045em" fill="currentColor">MOHIT STUDIO</text>
+          </svg>
+        </div>
+        <div class="foot-info">
+          <p class="foot-c1">
+            Mohit Studio<br>
+            <span>India · Remote Worldwide</span><br><br>
+            <a href="mailto:hello@mohitstudio.com">hello@mohitstudio.com</a><br>
+            <a href="https://www.youtube.com/results?search_query=roomnexa" target="_blank" rel="noopener">YouTube: Roomnexa ↗</a>
+          </p>
+          <p class="foot-c2">
+            Managed Accounts<br>
+            <span>Live Proof of Work</span><br><br>
+            <a href="https://www.instagram.com/listenmindfully/" target="_blank" rel="noopener">Instagram · @listenmindfully ↗</a><br>
+            <a href="https://www.instagram.com/roomnexa__official/" target="_blank" rel="noopener">Instagram · @roomnexa__official ↗</a>
+          </p>
+          <p class="foot-about">Video editing, Instagram profile handling &amp; YouTube management. Collaborating with creators, SaaS brands, and agencies.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Lab -->
+      <div class="lab" id="lab">
+        <canvas id="labCanvas"></canvas>
+        <pre class="lab-ascii" id="labText" hidden></pre>
+        <div class="lab-ui" id="labUI"></div>
+        <i class="lab-ring" id="labRing" aria-hidden="true"></i>
+        <button type="button" class="lab-shuffle" id="labShuffle">🔀 Shuffle</button>
+        <span class="lab-all" id="labLabel">Interactive Motion Lab</span>
+      </div>
+    </footer>
+  </section>
+
+  <!-- Case Study View -->
+  <section class="case" id="case" aria-label="Case study">
+    <div class="cs-band" aria-hidden="true"></div>
+    <div class="cs-bar">
+      <button type="button" class="cs-back" id="csBack">← All work</button>
+      <span class="cs-count" id="csCount"></span>
+      <button type="button" class="cs-next" id="csNext"></button>
+    </div>
+    <div class="cs-body" id="csBody"></div>
+  </section>
+
+  <!-- About View (Acid-lime #c6ff00 with Less/More slider) -->
+  <section class="about" id="about" aria-label="About Mohit Studio" data-bs="1">
+    <canvas class="ab-trail" id="abTrail" aria-hidden="true"></canvas>
+    <div class="ab-bar">
+      <label class="ab-bs">
+        <input type="range" id="abBs" min="0" max="3" step="1" value="1" aria-label="Copy depth: less or more detail" />
+        <span class="ab-bs-ends"><span>Less</span><span>More</span></span>
+      </label>
+      <a class="ab-go ab-go-studio tx" href="#ab-top">The studio</a>
+      <span class="ab-abcd" id="abAbcd"></span>
+      <a class="ab-go ab-go-contact tx" href="#ab-contact">Contact</a>
+    </div>
+
+    <div class="ab-top" id="ab-top">
+      <div class="ab-h tx" role="heading" aria-level="1" data-bs="0">Zero fluff. Pure retention.</div>
+      <div class="ab-h tx" role="heading" aria-level="1" data-bs="1">Zero fluff.<br>Edits &amp; accounts that actually grow.</div>
+      <div class="ab-h tx" role="heading" aria-level="1" data-bs="2">Purpose-led short-form &amp; YouTube<br>ecosystems for modern brands.</div>
+      <div class="ab-h tx" role="heading" aria-level="1" data-bs="3">We architect attention at the intersection<br>of algorithmic velocity, narrative craft &amp; culture.</div>
+
+      <div class="ab-intros">
+        <p class="ab-intro tx" data-bs="0">Video editor, Instagram profile handler &amp; YouTube manager. Currently running @listenmindfully and @roomnexa__official. Direct collaboration, no agency bloat.</p>
+        <p class="ab-intro ab-intro-plain tx" data-bs="1">Most brands post randomly and wonder why reach dies. I handle the full pipeline: hook scripting, pacing-obsessed video editing, Instagram profile optimization, YouTube packaging, and consistent publishing. You focus on your product or message; I turn it into daily momentum.</p>
+        <p class="ab-intro ab-intro-plain tx" data-bs="2 3">I run lean, end-to-end content operations for creators and tech brands like Roomnexa and Listen Mindfully. Every frame, caption, thumbnail, and upload schedule is intentional.</p>
+        <p class="ab-intro ab-intro-bs tx" data-bs="2 3">Leveraging data-backed retention curves and cross-platform distribution synergies, we unlock compounding organic reach across Reels, Shorts, and long-form YouTube funnels.</p>
+        <p class="ab-intro ab-intro-bs tx" data-bs="3">Small on purpose. Big on watch-time. Relentlessly optimizing your digital north star.</p>
+      </div>
+    </div>
+
+    <div class="ab-info" id="ab-contact">
+      <div>
+        <p class="ab-k tx">Based in</p>
+        <p class="tx ab-hang"><i>▼</i><span>India · Working Worldwide (Remote)</span></p>
+      </div>
+      <div>
+        <p class="ab-k tx">Contact</p>
+        <p class="tx"><i>→</i><a href="mailto:hello@mohitstudio.com">hello@mohitstudio.com</a></p>
+        <p class="ab-k ab-gap tx">Handled Accounts</p>
+        <p class="tx"><i>✶</i><a href="https://www.instagram.com/listenmindfully/" target="_blank" rel="noopener">@listenmindfully ↗</a></p>
+        <p class="tx"><i>✶</i><a href="https://www.instagram.com/roomnexa__official/" target="_blank" rel="noopener">@roomnexa__official ↗</a></p>
+        <p class="tx"><i>▶</i><a href="https://www.youtube.com/results?search_query=roomnexa" target="_blank" rel="noopener">Roomnexa YouTube ↗</a></p>
+      </div>
+      <div>
+        <p class="ab-k tx">Active Channels</p>
+        <ul class="ab-ul" id="aboutClients"></ul>
+      </div>
+      <div>
+        <p class="ab-k tx">Core Stack</p>
+        <ul class="ab-ul" id="aboutTools"></ul>
+      </div>
+    </div>
+
+    <div class="ab-media">
+      <div class="ab-box">
+        <p class="ab-box-hd tx">Collaborating with creators, SaaS teams, founders and brands.</p>
+        <div class="ab-box-ft">
+          <div class="ab-box-cols">
+            <p class="tx">Mohit Studio<br><span class="m">Video &amp; Social Ops</span><br><br><span class="m">hello@mohitstudio.com</span><br><span class="m">Remote · IST / Global</span></p>
+            <p class="tx">Managed Live<br><span class="m">Proof of Work</span><br><br><span class="m">@listenmindfully</span><br><span class="m">@roomnexa__official</span></p>
+          </div>
+          <div class="ab-box-row tx">
+            <a href="https://www.instagram.com/listenmindfully/" target="_blank" rel="noopener">Listen Mindfully</a>
+            <a href="https://www.instagram.com/roomnexa__official/" target="_blank" rel="noopener">Roomnexa IG</a>
+            <span class="ab-org">YT · Roomnexa</span>
+            <span class="ab-est">■ Est 2023</span>
+          </div>
+        </div>
+      </div>
+      <div class="ab-photo-card" aria-label="Editing & channel management showcase">
+        <canvas id="aboutReelCanvas"></canvas>
+        <div class="ab-photo-overlay">
+          <span>TIMELINE // 24FPS · 9:16 &amp; 16:9</span>
+          <span>@listenmindfully · @roomnexa__official</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="ab-sec" id="ab-work">
+      <p class="ab-letter ab-letter-wide tx">Working with me</p>
+      <div class="ab-body">
+        <p class="ab-txt tx" data-bs="0">Direct line. You talk to the editor and manager doing the actual cuts and posts.</p>
+        <p class="ab-txt tx" data-bs="1 2 3">Direct line. You talk to the person cutting the timeline, designing the hooks, writing the captions, and scheduling the uploads. No middlemen, no watered-down handoffs.</p>
+        <p class="ab-txt tx" data-bs="2 3">Our agile content sprints de-risk creative bottlenecks through rapid iteration and real-time analytics feedback loops.</p>
+        <p class="ab-txt tx" data-bs="3">Four steps. Compounding views.</p>
+        <div class="ab-list"><p class="ab-k tx">Services</p><div class="ab-rows" data-kind="S"></div></div>
+      </div>
+    </section>
+    <section class="ab-sec ab-step" id="ab-step1">
+      <p class="ab-letter tx">1</p>
+      <div class="ab-body"><p class="ab-txt tx">Audit – We review your Instagram or YouTube channel, raw footage, and growth bottlenecks.</p></div>
+    </section>
+    <section class="ab-sec ab-step" id="ab-step2">
+      <p class="ab-letter tx">2</p>
+      <div class="ab-body"><p class="ab-txt tx">System – Clear weekly deliverables, editing style guide, and posting cadence in writing.</p></div>
+    </section>
+    <section class="ab-sec ab-step" id="ab-step3">
+      <p class="ab-letter tx">3</p>
+      <div class="ab-body"><p class="ab-txt tx">Edit &amp; Manage – Fast cuts, sound design, captions, thumbnails, and full profile/channel handling.</p></div>
+    </section>
+    <section class="ab-sec ab-step" id="ab-step4">
+      <p class="ab-letter tx">4</p>
+      <div class="ab-body"><p class="ab-txt tx">Publish &amp; Iterate – Consistent uploads, retention tracking, and doubling down on winning formats.</p></div>
+    </section>
+
+    <section class="ab-sec ab-term" id="ab-rates">
+      <p class="ab-letter ab-letter-wide tx">Engagement</p>
+    </section>
+    <section class="ab-sec ab-price">
+      <p class="ab-letter ab-letter-wide tx">Reel / Short Pack</p>
+      <div class="ab-body">
+        <p class="ab-txt tx">High-retention vertical edits (9:16) with kinetic typography, SFX, color grading, and hook optimization for Instagram Reels &amp; YouTube Shorts.</p>
+      </div>
+    </section>
+    <section class="ab-sec ab-price">
+      <p class="ab-letter ab-letter-wide tx">Instagram Handler</p>
+      <div class="ab-body">
+        <p class="ab-txt tx">End-to-end profile management: bio &amp; highlight structure, content calendar, Reels editing, carousel direction, captions, hashtags, and publishing.</p>
+      </div>
+    </section>
+    <section class="ab-sec ab-price">
+      <p class="ab-letter ab-letter-wide tx">YouTube Manager</p>
+      <div class="ab-body">
+        <p class="ab-txt tx">Long-form 16:9 editing, product walkthroughs, retention pacing, SEO titles/descriptions, thumbnail direction, and Shorts repurposing.</p>
+      </div>
+    </section>
+
+    <section class="ab-sec" id="ab-abcd">
+      <div class="ab-abcd-hd" id="abAbcdHd" role="navigation" aria-label="ABCD"></div>
+      <p class="ab-letter tx">ABCD</p>
+      <div class="ab-body">
+        <p class="ab-txt tx" data-bs="0">Four pillars: A for Attention, B for Branding, C for Channels, D for Delivery.</p>
+        <p class="ab-txt tx" data-bs="1 2 3">Just like Studio Blunt's filing system, every project here fits into four drawers: Attention (Motion &amp; Hooks), Branding (Visual Consistency), Channels (Instagram &amp; YouTube Ops), and Delivery (Final Cuts &amp; Growth).</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- Hover Peek Floating 9:16 Card -->
+  <div class="peek" id="peek" aria-hidden="true">
+    <canvas id="peekCanvas"></canvas>
+    <div class="peek-name" id="peekName" hidden></div>
+  </div>
+
+  <!-- Story Lightbox (9:16 Instagram Story Viewer + Swipe-Up Info Drawer) -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project story viewer">
+    <div class="lb-back" id="lbBack"></div>
+    <div class="lb-nb lb-nb-prev" id="lbPrevNb" aria-label="Previous project"></div>
+    <div class="lb-stage">
+      <div class="lb-frame" id="lbFrame">
+        <div class="lb-bars" id="lbBars"></div>
+        <button type="button" class="lb-ic lb-close" id="lbClose" aria-label="Close story">
+          <svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+        <div class="lb-m" id="lbMedia"></div>
+        <div class="lb-ui" id="lbUi">
+          <button type="button" class="lb-pill lb-snd" id="lbSnd" aria-pressed="false">Sound</button>
+          <a class="lb-pill lb-link" id="lbLink" href="#" target="_blank" rel="noopener">Open ↗</a>
+          <button type="button" class="lb-pill lb-i" id="lbInfoBtn">Info</button>
+        </div>
+        <div class="lb-drawer" id="lbDrawer">
+          <div class="lb-grab" id="lbGrab" title="Click or drag down to close info"></div>
+          <div class="lb-dr" id="lbDrawerContent"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lb-nb lb-nb-next" id="lbNextNb" aria-label="Next project"></div>
+  </div>
+
+  <!-- Custom Frosted-Glass Square Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+  <script type="module" src="/src/js/app.js"></script>
+</body>
+</html>
